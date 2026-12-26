@@ -1,0 +1,9 @@
+# The Vercel project publishes only the static public/ website.
+# Deploy backend/ separately to the persistent VPS using docs/VERCEL-DEPLOYMENT.md.
+backend/
+docs/
+scripts/
+test/
+*.akb
+.DS_Store
+Thumbs.db

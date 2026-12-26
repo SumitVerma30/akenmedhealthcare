@@ -1,0 +1,15 @@
+# Local tools and secrets
+.vercel/
+node_modules/
+backend/node_modules/
+backend/.env
+backend/data/
+backend/.data/
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite-*
+backend/backups/
+*.akb
+*.log
+.DS_Store
+Thumbs.db
