@@ -1,0 +1,14 @@
+{
+  "name": "akenmed-healthcare-vercel-web",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:backend": "npm --prefix backend test",
+    "check": "node scripts/check-deployment.js"
+  }
+}
